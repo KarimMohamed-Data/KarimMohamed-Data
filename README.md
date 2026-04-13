@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Karim Mohamed! 👋
 
-<!--
-**KarimMohamed-Data/KarimMohamed-Data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Data Analyst** enthusiast, passionate about uncovering stories hidden in data and turning them into visual insights.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 **What I’m currently working on:** Building and refining my portfolio with projects involving **SQL, Power BI, and Python**.
+- 🛠️ **Tools & Tech:** - **Data Analysis:** SQL, Python (Pandas, NumPy).
+- 📊 **Visualization:** Power BI, Excel.
+- 📫 **How to reach me:**
+- - [LinkedIn](https://www.linkedin.com/in/karim-mohamed-ab98983a5/) | [Email](mailto:Km678166@gmail.com) | [WhatsApp](https://wa.me/201124344438)
+---
+### 📊 Portfolio Highlights:
+* **SQL:** - Data Job Market Analysis.
+  - Sales Analysis Project (Database Management & Querying).
+* **Power BI:** Interactive Sales & Business Dashboards.
+* **Python:** Exploratory Data Analysis (EDA) projects.
