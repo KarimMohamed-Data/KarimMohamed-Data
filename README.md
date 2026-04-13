@@ -10,6 +10,6 @@ I am a **Data Analyst** enthusiast, passionate about uncovering stories hidden i
 ---
 ### 📊 Portfolio Highlights:
 * **SQL:** - Data Job Market Analysis.
-  - Sales Analysis Project (Database Management & Querying).
+  - Ecommerce Customer Insights & Retention Analysis.
 * **Power BI:** Interactive Sales & Business Dashboards.
 * **Python:** Exploratory Data Analysis (EDA) projects.
